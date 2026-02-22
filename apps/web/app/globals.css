@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens — premium, journey-align inspired */
+:root {
+  /* Colors — dark theme with accent */
+  --color-bg: #0a0a0b;
+  --color-surface: #141416;
+  --color-muted: #1c1c1f;
+  --color-border: #2a2a2e;
+  --color-text: #fafafa;
+  --color-text-muted: #a1a1aa;
+  --color-accent: #e8e0d5;
+  --color-accent-hover: #f5f0e8;
+
+  /* Typography */
+  --font-display: "Instrument Serif", "Georgia", serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --text-hero: clamp(2.5rem, 5vw, 4rem);
+  --text-h1: clamp(2rem, 3vw, 3rem);
+  --text-h2: clamp(1.5rem, 2.5vw, 2.25rem);
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --leading-tight: 1.2;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.75;
+
+  /* Spacing */
+  --spacing-section: clamp(4rem, 10vw, 6rem);
+  --spacing-block: clamp(1.5rem, 3vw, 2rem);
+  --spacing-card: 1.5rem;
+
+  /* Radii */
+  --radius-card: 12px;
+  --radius-button: 8px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply antialiased;
+    font-family: var(--font-body);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: var(--leading-normal);
+  }
+}
+
+@layer components {
+  .section-label {
+    font-family: var(--font-display);
+    font-size: var(--text-small);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+  }
+}
